@@ -1,0 +1,9 @@
+Write a program where you will take a input from user 
+n -> Size of the array
+
+arr -> Input array
+Take elements from the user
+sort the array in descending order
+
+I need to print the frequency
+
